@@ -3,7 +3,6 @@
   "sounds": {
     "enabled": false
   },
-  "font": "JetBrainsMonoNL Nerd Font Mono",
   "font_size": 14,
   "font_ligatures": false,
   "telemetry": false,

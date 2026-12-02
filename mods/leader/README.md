@@ -18,6 +18,8 @@ closes it.
 | `s` | Go to a space (the shipped `picker`) |
 | `e` | Nvim tab (`../nvim-tab`) |
 | `g` | Lazygit tab (`../lazygit-tab`) |
+| `r` | Reviewr tab (`../reviewr-tab`) |
+| `d` | Three-way diff (`../tri-diff`) |
 | `p` | Flip the main area between the tab and the PRs dashboard (`../prs`); flipping back refocuses the pane you were in |
 | `ctrl-f` | Sessionizer (`../sessionizer`) |
 | `ctrl-n` | New space, asking for its name |
@@ -35,4 +37,4 @@ Add a row to `BINDINGS` in `main.js`: `key` is matched against the keystroke
   `leader.send` in the `mod:leader` context; without that it would close the
   popup instead.
 - `p` looks for a stack with id `main-stack` and a child `prs`, as in
-  `layouts/pcheng.json`.
+  `layouts/karanshah.json`.

@@ -4,3 +4,5 @@ mods/*/jsconfig.json
 # Claude Code session bookkeeping.
 .claude/
 **/.claude/
+# Per-machine: which GitHub the PRs dashboard asks. See mods/prs/README.md.
+prs.json

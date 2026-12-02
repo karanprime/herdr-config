@@ -26,7 +26,7 @@ function sourceItems(source) {
 }
 
 // Lets sources start background work (reads, fetches) with a view's cx.
-// Called from the tab bar's render, which is always shown in the pcheng layout.
+// Called from the tab bar's render, which is always shown in the karanshah layout.
 export function syncSources(cx) {
   const errors = {};
   for (const source of SOURCES) {
