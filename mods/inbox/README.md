@@ -7,7 +7,7 @@ draws the tab bar with the button that opens it.
 ## Use
 
 `cmd-i` (`keys.json`: `inbox.toggle`) or the tab bar's Inbox button toggles the
-panel. In `layouts/pcheng.json` the tab bar is the `tabs` block
+panel. In `layouts/karanshah.json` the tab bar is the `tabs` block
 (`"props": { "part": "tabs" }`) and the panel is the `inbox` child of the
 `panel-body` stack on the right.
 

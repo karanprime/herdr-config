@@ -5,10 +5,10 @@ import { View, div, svg, image } from "gpui-kit";
 import { h_flex, v_flex } from "gpui-base";
 import { theme, spaces, panes, knownAgents, run, openOverlay, closeOverlay, props, window, keys, shared, setShared } from "herdr";
 
-// The last agents each machine reported, shown at once while knownAgents() checks again.
 // Makes the tab through new-tab, which adds it last and shows it.
 const newTab = (args) => openOverlay({ mod: "new-tab", kind: "popup", width: 1, height: 1, props: args });
 
+// The last agents each machine reported, shown at once while knownAgents() checks again.
 const KNOWN = "new-menu.agents";
 
 function shortcut(name) {

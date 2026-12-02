@@ -16,6 +16,8 @@ const BINDINGS = [
   { key: "s", label: "Go to space", act: () => run("mod.open", { name: "picker" }) },
   { key: "e", label: "Nvim tab", act: () => run("mod.open", { name: "nvim-tab" }) },
   { key: "g", label: "Lazygit tab", act: () => run("mod.open", { name: "lazygit-tab" }) },
+  { key: "r", label: "Reviewr tab", act: () => run("mod.open", { name: "reviewr-tab" }) },
+  { key: "d", label: "Three-way diff", act: () => run("mod.open", { name: "tri-diff" }) },
   { key: "p", label: "PRs dashboard", act: (_t, _k, pane) => togglePrs(pane) },
   { key: "ctrl-f", label: "Sessionizer", act: () => run("mod.open", { name: "sessionizer" }) },
   { key: "ctrl-n", label: "New space", act: () => openOverlay({ mod: "prompt", kind: "dialog", width: 360, props: { title: "New space", command: { name: "space.new" } } }) },
@@ -37,7 +39,7 @@ const find = (node, id) => {
 };
 
 // Flips the layout's main area between the shown tab and the PRs dashboard
-// (layouts/pcheng.json's main-stack). Back to the tab, `pane` (the one focused
+// (layouts/karanshah.json's main-stack). Back to the tab, `pane` (the one focused
 // when the leader opened) gets the keyboard again.
 const togglePrs = (pane) => {
   if (find(layout(), "main-stack")?.active !== "prs") return run("layout.select", { stack: "main-stack", child: "prs" });

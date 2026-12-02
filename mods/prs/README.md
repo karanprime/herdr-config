@@ -10,13 +10,13 @@ It fills the main area in place of your tabs, in whichever space you're in.
   the same, and shows the Needs me count. Clicking a tab while the dashboard
   shows goes back to the tabs.
 
-It lives in the layout's `main-stack` (`layouts/pcheng.json`), so it stays
+It lives in the layout's `main-stack` (`layouts/karanshah.json`), so it stays
 loaded while hidden: it fetches when it loads and every 5 minutes, and is
 already up to date when you look. A refresh takes about 20 s.
 
 ## Config
 
-`prs.json` at the repo root (linked into `~/.config/herdr-app` by `install`):
+`prs.json` at the repo root, linked into `~/.config/herdr-app` by `install`. It's gitignored, so create it on each machine before running `install`:
 
 ```json
 { "host": "github.rbx.com" }
