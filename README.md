@@ -28,6 +28,7 @@ after adding a theme, layout or mod. Then pick the layout with
 | [`mods/new-tab`](mods/new-tab/README.md) | cmd-t: a new tab at the end of the space, not after the active one; the other mods make their tabs through it |
 | [`mods/new-menu-end`](mods/new-menu-end/README.md) | The tab bar's `+` menu: Herdr's `new-menu`, cloned to make its tabs through `new-tab` |
 | [`mods/smart-close`](mods/smart-close/README.md) | cmd-w: confirm, then close the pane if the tab has several, else the tab |
+| [`mods/file-viewer`](mods/file-viewer/README.md) | ctrl/cmd-click a file or folder path in a terminal or a markdown note: read it in a new tab (markdown rendered, code highlighted) or browse it, then open its repo in VS Code; works on remote machines |
 | [`mods/prs`](mods/prs/README.md) | ctrl-space p: a dashboard of your PRs (Needs me, mine, review requested, involved, merged) in place of the tabs, with filter chips and search |
 
 Herdr doesn't reload a symlinked mod when git changes its files. Switch layouts
