@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "File viewer",
+  "link_handlers": [
+    { "kind": "file", "pattern": "(?i)\\.(md|markdown|txt|json|toml|ya?ml|js|ts|tsx|jsx|py|rs|go|c|h|cc|cpp|hpp|cs|lua|luau|sh|css|html|sql|log|cmake)(:\\d+(:\\d+)?)?[.,;:!?)\\]'\"]*$" },
+    { "kind": "file", "pattern": "/[^/.]+[.,;:!?)\\]'\"]*$" }
+  ]
+}
