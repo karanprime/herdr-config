@@ -89,7 +89,7 @@ export default class FileViewer extends View {
       const goto = this.line ? `${file}:${this.line}` : file;
       const host = machine && (JSON.parse((await hc(["machine", "ls", "--json"])).stdout).machines.find((m) => m.name === machine)?.target ?? machine);
       const uri = (p) => `vscode-remote://ssh-remote+${host}${encodeURI(p)}`;
-      const args = host ? ["--folder-uri", uri(root), "--file-uri", this.line ? `${uri(file)}:${this.line}` : uri(file)] : [root, "-g", goto];
+      const args = host ? ["--folder-uri", uri(root), "--file-uri", uri(file)] : [root, "-g", goto];
       const c = await exec("code", args);
       if (c.code !== 0) throw new Error(c.stderr.trim());
     } catch (e) {
