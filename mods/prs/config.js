@@ -12,7 +12,7 @@ const KEYS = ["host"];
 // Resolves with { host }. Throws with what's wrong, naming the file.
 export async function readConfig() {
   const text = await readTextFile(`${appHome()}/${CONFIG}`);
-  if (text === null) throw new Error(`no ${CONFIG} in ${appHome()}`);
+  if (text === null) throw new Error(`no ${CONFIG} in ${appHome()}; create it in the repo as { "host": "github.com" } and run install`);
   let config;
   try {
     config = JSON.parse(text);

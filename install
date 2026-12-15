@@ -50,7 +50,7 @@ log_info "Symlinking Herdr app configs into $(pretty "$APP_HOME")..."
 
 for file in keys.json settings.json sessionizer.json prs.json; do
   if [ ! -e "$REPO/$file" ]; then
-    log_warn "No $file in the repo, not linked (see README)"
+    log_warn "No $file in the repo, not linked (see README; prs.json is { \"host\": \"github.com\" })"
     continue
   fi
   link "$REPO/$file" "$APP_HOME/$file"
